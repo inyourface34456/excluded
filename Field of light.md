@@ -5,8 +5,8 @@ This is a very bright field. There is a tree in the center with 5 portals, the o
 ___
 
 Black = (not a true teleport), black room with baby cooing and cold wind blowing
-Green = [[NOISE]] 
+Green = [[forest of stone]]
 White = [[Inbetween Worlds]]
 Blue = [[swim]]
 White 2 (north on the tree) = [[staircase]]
-Rainbow = 
+Rainbow = [[NOISE]]

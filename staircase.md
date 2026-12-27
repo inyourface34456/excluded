@@ -1,4 +1,4 @@
-| id  | 102388667790989 |
+| aid | 102388667790989 |
 | --- | --------------- |
 This is a large world is a very long stair case. If you travel down the staircase, there is some wooden platform coming out at roughly 45 degrees. If the player jumps on it and go straight down, they may run into another similar wood platform. If the player fall of that platform, they will die, and a loud noise will play. If the bell has been rung, they will hear the same loud noise and be teleported to the [[Lenny]] The player will continue to fall, and eventually die. If the player goes to high up on the stair case, it will play a loud noise and kill the player. If they go too far down, the staircase stops and it will kill the player with a loud noise. Above the yellow portal, there is a picture[^2] There are 5 portals. 
 ___

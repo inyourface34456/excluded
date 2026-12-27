@@ -1,0 +1,2 @@
+
+this is an obsidian vault, i have .gitignored the .obsidian folder, but i find a very useful feature is to be the ability to find the shortest route between two paths. i have a plugin, but it is ai slop, so i will not release it yet. just use you mind to find the shortest path using graph view, if not the easist thing, it is the best way without computer assistance.
