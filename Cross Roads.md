@@ -6,5 +6,5 @@ ___
 
 Death = [[endless rain]]
 Left, Yellow = [[excitement]]
-Right, Grey = 
-Straight, Purple = 
+Right, Grey = [[climactic]]
+Straight, Purple = [[gravity]] 

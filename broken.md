@@ -1,3 +1,4 @@
+w
 
 | id         | 12816396180 |
 | ---------- | ----------- |
@@ -5,6 +6,6 @@ This is a medium sized world with many collapsing buildings. The building parts 
 ___
 
 Yellow[^1] = [[Ruins]], [[Apocalypse]]
-Orange = 
+Orange = [[Field of light]]
 
 [^1]: Seems to be random
