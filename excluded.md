@@ -20,4 +20,4 @@ Brown = [[hallway]]
 ___
 [^1]: You must die to get here
 [^2]: ![[Pasted image 20261226145425.png]]
-[^3]: The only time i could get it to appear is after dieing in [[Early morning sunrise]], and then leaving and rejoining. Any other ways this can appear will be documented here.
+[^3]: The only time i could get it to appear is after dying in [[Early morning sunrise]], and then leaving and rejoining. Any other ways this can appear will be documented here.
