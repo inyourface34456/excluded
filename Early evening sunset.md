@@ -6,5 +6,5 @@ This is a large world. The player spawns in a gazebo. It is primary wood, and th
 ___
 
 Green = [[Ancient Friends]] 
-Yellow = 
-White = 
+Yellow = [[Bob]]
+White = [[Fabric]] 

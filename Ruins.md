@@ -9,5 +9,5 @@ It is unclear who or what party wrote that book, or what the 9966 at the end mea
 ___
 
 Red = [[Apocalypse]]
-Brown = 
-Yellow = 
+Brown = [[The hanging plates]] 
+Yellow = [[Inbetween Worlds]]

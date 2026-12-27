@@ -1,6 +1,5 @@
-| id         | 16585936725 |
-| ---------- | ----------- |
-| universeId | 2527073514  |
+| id  | 16585936725 |
+| --- | ----------- |
 
 This world is a very small floating island, with peaceful music and one tree. Said tree has a hanging sign that reads `This place is so peaceful. Its almost as if the stone giant or "Bob" as they've been named, is keeping this place from being touched by evil.`  
 
@@ -11,5 +10,5 @@ The sign swings perpetually. This tree is not climbable (the leaves have collisi
 There are two portals in this world.
 ___
 
-Orange = 
-Pale Green = [[Early evening sunset]] 
+Orange = [[Early evening sunset]] 
+Pale Green = [[climactic]] 

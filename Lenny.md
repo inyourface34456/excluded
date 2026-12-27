@@ -6,4 +6,4 @@ This is a world manly consisting of water. The player spawns on the shoulder of 
 ___
 
 Green = [[ethereal sense]] 
-Blue = 
+Blue = [[desolate]] 
