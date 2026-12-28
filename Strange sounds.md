@@ -1,0 +1,4 @@
+
+| id  | 18782409637 |
+| --- | ----------- |
+This is a large black world that is very tall and thin. The gravity here is very low. The world starts with a single color changing brick. Once the song that is playing drops, a lot of color changing bricks will spawn in.  After some time (at least one loop of the song), the walls will begin to become white, and the bricks that have fallen on the ground will be knocked into the air again. Then the walls will start changing color as well. Around the same time that this happens, the player will start to hear an extension to the song. The bricks also tend to cluster in the corners of this world. After some time, all gravity will disappear.  After some time, the song will end, and the player will be teleported to [[Barber shop]]. 

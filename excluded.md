@@ -24,6 +24,8 @@ Above the land and due north, to the west and just before the white portal, ther
 
 On top of the land, due northeast, there is a small ledge about halfway to the portal, where there is a book that reads `It's a Tolpa. That's just what it is. I don't know what else to say. #9 only died because he believed it would kill him, and he didn't even really die! I hate how we're all just pretending like he's gone? He isn't! He isn't dead! I hear him moving underground! I've seen him! I'VE SEEN HIM! -#4`
 
+Just south of the book is a bell. When it is rung twice, it will teleport the player to [[Strange sounds]]. 
+
 On top of the land and to the west, the player can jump into the first visible gap. There are two white portals and a sign that reads `A piece of bob. -#4`.
 
 In the southeast corner, there is a dead-looking onlooker, with a sign reading `I... I think it's dead. -#9966`. The white dots have turned yellow. The cone is black with yellow marbling.
@@ -40,12 +42,14 @@ White = [[Inbetween Worlds]]
 Brown = [[hallway]]
 Red = [[no way out]]
 Left Wall = [[choice]]
-Above Ground White = New found emptiness
+Above Ground White = [[New found emptiness]][^4]
 Blue = [[forest of stone]]
 Bob White = [[forest of stone]]
 Non-Bob White = [[forest of stone]]
+Bell = [[Strange sounds]]
 
 ___
 [^1]: The player must die to reach this world.
 [^2]: ![[Pasted image 20261226145425.png]]
 [^3]: The only time it could be made to appear was after dying in Early morning sunrise and then leaving and rejoining. Any other ways in which it can appear will be documented here.
+[^4]: Only appears sometimes, conditions to make it appear are unknown, suspected to be random.
