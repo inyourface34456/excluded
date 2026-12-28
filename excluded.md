@@ -1,12 +1,12 @@
 
 | id         | 6697540142 |
 | ---------- | ---------- |
-
+| universeId | 2527073514 |
 This is a [strange Roblox game](https://www.roblox.com/games/6697540142/excluded) that is a series of connected subworlds. These notes are formatted as follows: `(portal_color) = (new_world_name).` Exceptions are noted with a footnote.
 
 ## World 1
 
-There is a ladder directly next to where the player spawns, which is far away from the ground. The player can get on the ladder by pressing W as soon as they join the game (the most reliable method is to press W repeatedly while the game is loading). On top of the land is a small building with a music player and a computer, and on the side of the building is a satellite dish. Clicking the computer will make it flash.
+There is a ladder directly next to where the player spawns, which is far away from the ground. The player can get on the ladder by pressing W as soon as they join the game (the most reliable method is to press W repeatedly while the game is loading). On top of the land is a small building with a music player and a computer, and on the side of the building is a satellite dish. Clicking the computer will make it flash. Clicking the radio will give the "Radio_1" badge.
 
 The main walkway is a thin ledge with a void below. The main texture is brown, similar to dirt. There is a strange red symbol[^2] above the white portal. There is sometimes a second portal in the corner west of where the player spawns. The conditions that make it appear are unknown[^3].
 
@@ -16,7 +16,7 @@ Touching the red symbol above the white portal will bring the player to [[no way
 
 If the player travels due north for a while on top of the land, they can reach a rest area, where a note reads `What are you doing all the way out here? This is my safe place. You should really leave. -#6`
 
-Above the land and to the northwest, shortly beyond the white portal, there is a portal that can lead to [[New found emptiness]].
+Above the land and to the northwest, shortly beyond the white portal, there is a portal that can lead to New found emptiness.
 
 Walking against the left wall can lead to [[choice]].
 
@@ -40,7 +40,7 @@ White = [[Inbetween Worlds]]
 Brown = [[hallway]]
 Red = [[no way out]]
 Left Wall = [[choice]]
-Above Ground White = [[New found emptiness]]
+Above Ground White = New found emptiness
 Blue = [[forest of stone]]
 Bob White = [[forest of stone]]
 Non-Bob White = [[forest of stone]]
