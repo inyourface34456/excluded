@@ -4,5 +4,5 @@
 This is a parallelogram shaped room with lots of hanging lanterns or lights. They move when the player moves. There is what appears to be portals in the unlit corners in the rooms. 
 ___
 
-East = [[House in the sky]] 
-West = [[Ni]] 
+North = [[House in the sky]] 
+South = [[Ni]] 

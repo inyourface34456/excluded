@@ -8,7 +8,8 @@ Dark Blue = [[Field of infinite strings]]
 Light Blue = [[Onlookers]]
 Pink = [[Reality litterally folding in on itself]]
 Pink 2[^1] = [[gravity]]
-Light Green = [[Totem]]
+Light Green = ~~Totem~~[^3]
 
 [^1]: Higher up on the stair case, same color
 [^2]: ![[Pasted image 20261226161035.png]]  This picture is a bit washed out, as i had to zoom out quite a lot to get it square.
+[^3]: The portal is no longer there

@@ -28,7 +28,9 @@ Going on top, and west, and the firsdt gap you see, jump in. there is two white 
 
 On the south east corner, there is a dead looking onlooker, with a sign reading `I... I think it's dead. -#9966`. the white dots have turned yellow. the cone is black with yellow marbling.
 
-Travling SW from the ladder on top of then land, there is 3 stone blocks. from left to right: `What are you doing all the way here? There is nothing for you out here. If you found this then you probably know where evrything is.`, `Ring the bell and come back here...` inbetween the two stone blocks, there is a stone sphere, and clicking it sounds a buzzer. travvling NW from the pair, there is one more stone block that reads `It's evil. Don't mess with it. It might call it up here.` 
+Travling SW from the ladder on top of then land, there is 3 stone blocks. from left to right: `What are you doing all the way here? There is nothing for you out here. If you found this then you probably know where evrything is.`, `Ring the bell and come back here...` inbetween the two stone blocks, there is a stone sphere, and clicking it sounds a buzzer. travvling NW from the pair, there is one more stone block that reads `It's evil. Don't mess with it. It might call it up here.` I suspest that there is a bell that needs to be rung first.
+
+Just behind where the player spawns, there is a small part of the wall that is clickable, clicking it will open a passage where the world [[200k!!]]. the only portal in this world is one that leads back to [[excluded]]. 
 ___
 # Portals
 

@@ -36,3 +36,8 @@ Right = [[Fabric]]
 25 (very pale pink) = [[staircase]]
 26 (blue) = [[swim]]
 27 (creamy yellow) = [[The hanging plates]]
+
+There is some pmore portals that are invisible.
+
+Invis 1 (at the end, between the northmost one and #27) = [[___]]
+Invis 2 (at the fartest most ne side) = [[______________]]
