@@ -1,8 +1,8 @@
-| wid        | 104212289237052 |
+| id         | 104212289237052 |
 | ---------- | --------------- |
-This is a large world with many small trees, and 4 extremely large trees. The walk speed is very fast, as is the jump height. On the back of one of the trees, there is text (not a sign) that reads `How does time work? I dont really understand. The past and future seem to merge with the present. Not always though. There are still plenty of times that I can't see or undrstand. It's a little maddning.` Near the top of one of the trees,  There is a thin green portal that plays a local sound that consists of nice piano music. There is four portals in this world.
+This is a large world with many small trees and four extremely large trees. The walk speed is very fast, and the jump height is very high. On the back of one of the trees, there is text (not a sign) that reads `How does time work? I don't really understand. The past and future seem to merge with the present. Not always though. There are still plenty of times that I can't see or understand. It's a little maddening.` Near the top of one of the trees, there is a thin green portal that plays a local sound consisting of pleasant piano music. There are four portals in this world.
 ___
 Orange = [[Early evening sunset]]
 Light Green (or Teal) = [[Lenny]]
-Yellow = [[Bob]] 
-Green (closer to emerald) = [[Totem]] 
+Yellow = [[Bob]]
+Green (closer to emerald) = [[Totem]]

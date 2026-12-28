@@ -1,4 +1,4 @@
 
 | id  | 14776215460 |
 | --- | ----------- |
-This world is a large black hallway. The player canot move. It shows a red character rising from the ground, and the player vision slowly turns greyscale. Once the entity fully emerges, the players vision is fully greyscale, and they will hear a loud sound, and the floor will drop out, the the player will die. they will then be teleported to [[Barber shop]].
+This world is a large black hallway. The player cannot move. A red character is shown rising from the ground, and the player's vision slowly turns greyscale. Once the entity fully emerges, the player's vision is fully greyscale, a loud sound will play, the floor will drop out, and the player will die. They will then be teleported to [[Barber shop]].

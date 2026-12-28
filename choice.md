@@ -1,22 +1,22 @@
 
 | id  | 16948608270 |
 | --- | ----------- |
-This world is one long hallway lined with many portals. There is ~30 portals.
+This world is one long hallway lined with many portals. There are approximately 30 portals.
 ___
 
-I will order these via number. there is three special cases, one on the right, one behind you and one at the end.
+The portals are ordered by number. There are three special cases: one on the right, one behind the player, and one at the end.
 
-South = [[excluded]] 
+South = [[excluded]]
 North = [[excluded]]
-Right = [[Fabric]] 
+Right = [[Fabric]]
 1 (white) = [[Inbetween Worlds]]
-2 (oragnge) = [[Apocalypse]]
+2 (orange) = [[Apocalypse]]
 3 (yellow) = [[Bob]]
 4 (light blue) = [[broken]]
 5 (sky blue) = [[climactic]]
 6 (white) = [[Cross Roads]]
 7 (dark blue) = [[desolate]]
-8 (forrest green) = [[Dramatic forest]]
+8 (forest green) = [[Dramatic forest]]
 9 (beige) = [[Early morning sunrise]]
 10 (pale green) = [[endless rain]]
 11 (pink) = [[excitement]]
@@ -26,7 +26,7 @@ Right = [[Fabric]]
 15 (hot pink) = [[gravity]]
 16 (white) = [[hollow]]
 17 (white) = [[Inbetween Worlds]]
-18 (bright blue) = [[Lenny]] 
+18 (bright blue) = [[Lenny]]
 19 (light green) = [[natural path]]
 20 (very pale green) = [[Onlookers]]
 21 (light pink) = [[Peaceful rest?]]
@@ -37,7 +37,7 @@ Right = [[Fabric]]
 26 (blue) = [[swim]]
 27 (creamy yellow) = [[The hanging plates]]
 
-There is some pmore portals that are invisible.
+There are some additional portals that are invisible.
 
-Invis 1 (at the end, between the northmost one and #27) = [[___]]
-Invis 2 (at the fartest most ne side) = [[______________]]
+Invisible 1 (at the end, between the northernmost one and #27) = [[___]]
+Invisible 2 (at the farthest northeast side) = [[______________]]

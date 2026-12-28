@@ -1,9 +1,9 @@
 
 | id  | 111828646201899 |
 | --- | --------------- |
-This world is dark with a lanterns floating in the sky. There is a constant wind sound, and the lanterns constantly move. The player character model is replaced with a translucent white generic modal.  there is one White portal behind a door. waiting too long will teleport the player to [[Surprise Party]]. If the player walks due south, ther is a bulding that is a large space. Closest to the door, ther is 6 lanterns, all connected to ropes that are connected to the ceiling. Going father into the room, There is two columns of 12 street lamps. the left column of lamps has some debris. The main debris seem to be metal bars, and some wood peices as well. The debris is touching 3 lamps, knocks over 2.
+This world is dark, with lanterns floating in the sky. There is a constant wind sound, and the lanterns constantly move. The player character model is replaced with a translucent white generic model. There is one white portal behind a door. Waiting too long will teleport the player to [[Surprise Party]]. If the player walks due south, there is a building containing a large space. Closest to the door, there are six lanterns, all attached to ropes that are connected to the ceiling. Farther into the room, there are two columns of 12 street lamps. The left column of lamps has some debris. The main debris appears to be metal bars, with some wood pieces as well. The debris is touching three lamps and has knocked over two.
 ___
 
-White = [[Surprise Party]] 
-Yellow = [[Land of Islands]] 
-White = [[Ni]] 
+White = [[Surprise Party]]
+Yellow = [[Land of Islands]]
+White = [[Ni]]
