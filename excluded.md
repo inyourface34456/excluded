@@ -26,7 +26,7 @@ On top of the land, due northeast, there is a small ledge about halfway to the p
 
 Just south of the book is a bell. When it is rung twice, it will teleport the player to [[Strange sounds]]. 
 
-On top of the land and to the west, the player can jump into the first visible gap. There are two white portals and a sign that reads `A piece of bob. -#4`.
+On top of the land and to the west, the player can jump into the first visible gap. There are two white portals and a sign that reads `A piece of bob. -#4`. On the way down the crevase, there is a white sphere. Clicking on that sphere will make a buzzer sound. However, If the player clicks the dead onlooker to the southeast, it will teleport the player to [[Onlookers]].
 
 In the southeast corner, there is a dead-looking onlooker, with a sign reading `I... I think it's dead. -#9966`. The white dots have turned yellow. The cone is black with yellow marbling. The onlooker is also clickable. It is unclear is there is any effect to clicking it. 
 
@@ -47,6 +47,7 @@ Blue = [[forest of stone]]
 Bob White = [[forest of stone]]
 Non-Bob White = [[forest of stone]]
 Bell = [[Strange sounds]]
+White Sphere = [[Onlookers]] 
 
 ___
 [^1]: The player must die to reach this world.
