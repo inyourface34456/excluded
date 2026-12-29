@@ -28,7 +28,7 @@ Just south of the book is a bell. When it is rung twice, it will teleport the pl
 
 On top of the land and to the west, the player can jump into the first visible gap. There are two white portals and a sign that reads `A piece of bob. -#4`.
 
-In the southeast corner, there is a dead-looking onlooker, with a sign reading `I... I think it's dead. -#9966`. The white dots have turned yellow. The cone is black with yellow marbling.
+In the southeast corner, there is a dead-looking onlooker, with a sign reading `I... I think it's dead. -#9966`. The white dots have turned yellow. The cone is black with yellow marbling. The onlooker is also clickable. It is unclear is there is any effect to clicking it. 
 
 Traveling southwest from the ladder on top of the land, there are three stone blocks. From left to right: `What are you doing all the way here? There is nothing for you out here. If you found this then you probably know where everything is.`, `Ring the bell and come back here...` Between the two stone blocks, there is a stone sphere, and clicking it sounds a buzzer. Traveling northwest from the pair, there is one more stone block that reads `It's evil. Don't mess with it. It might call it up here.` It is suspected that there is a bell that must be rung first.
 
